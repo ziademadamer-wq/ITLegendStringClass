@@ -1,1 +1,2 @@
 # ITLegendStringClass
+This is a custom class designed to emulate the native .NET `String` class. The objective is to gain insight into the internal workings of built-in classes, apply Object-Oriented Programming (OOP) concepts, and implement a selection of methods found in the original `String` class. This project is part of a series of training exercises provided by Ali Shahin, aimed at developing programming logic and problem-solving skills through the simulation of native classes and data structures.
