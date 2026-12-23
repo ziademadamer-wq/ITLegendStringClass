@@ -1,0 +1,16 @@
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.exe
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.deps.json
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.runtimeconfig.json
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.runtimeconfig.dev.json
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.dll
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\bin\Debug\net10.0\StringClassRevision.pdb
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.AssemblyInfoInputs.cache
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.AssemblyInfo.cs
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.csproj.CoreCompileInputs.cache
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.dll
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\refint\StringClassRevision.dll
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.pdb
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringClassRevision.genruntimeconfig.cache
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\ref\StringClassRevision.dll
+C:\Users\NOUR SOFT\source\repos\C#\C#OOP Projects\StringClassRevision\StringClassRevision\obj\Debug\net10.0\StringCl.7E82FC71.Up2Date
